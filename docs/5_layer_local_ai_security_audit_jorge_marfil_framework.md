@@ -68,14 +68,13 @@ High download counts or valid SHA-256 file hashes only prove file integrity—no
    ```powershell
    ollama list
    ```
+
+and then run the following command for every model in the list. For instance, if you have `qwen2.5:14b` then,
+
 2. **Inspect the raw chat template for every installed model:**
    ```powershell
-   ollama show --template nomic-embed-text
-   ollama show --template qwen2.5-coder:1.5b
-   ollama show --template deepseek-r1:1.5b
-   ollama show --template qwen2.5:7b
    ollama show --template qwen2.5:14b
-   ollama show --template qwen2.5-coder:7b
+
    ```
 
 #### Verification & Remediation

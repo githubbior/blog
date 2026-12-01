@@ -1,6 +1,6 @@
 # 5-Layer Local AI Security Audit & Hardening Guide
 
-> **Overview:** Based on the 5-layer defense-in-depth framework analyzed by Jorge Marfil (*"Tu IA Local No Es Tan Privada Como Crees"*), securing a local LLM setup goes beyond patching software CVEs. Modern local AI risks stem from browser-based cross-origin attacks, hidden Jinja chat templates, accidental secret indexing in RAG pipelines, and over-privileged autonomous agents.
+> **Overview:** Based on the 5-layer defense-in-depth framework analyzed by Jorge Marfil (*"Tu IA Local No Es Tan Privada Como Crees"*), securing a local LLM setup goes beyond patching software CVEs (Common Vulnerabilities and Exposures). Modern local AI risks stem from browser-based cross-origin attacks, hidden Jinja chat templates, accidental secret indexing in RAG pipelines, and over-privileged autonomous agents.
 
 ---
 
